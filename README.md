@@ -37,6 +37,6 @@ pip install pandas numpy scipy matplotlib openpyxl pillow
 
 ## About
 
-Built as part of a self-directed learning project in production data analysis and reservoir surveillance with Python. Documented step by step on LinkedIn; follow along for upcoming parts.
+Built as part of a self-directed learning project in production data analysis and reservoir surveillance with Python.
 
 This is a work in progress, shared for learning purposes. Feedback and suggestions are very welcome!
