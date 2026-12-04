@@ -11,6 +11,7 @@ This series follows the standard PDA workflow (Data QC → trend analysis → wa
 ## Series Progress
 
 * ✅ Part 1: Data QC & Surveillance Diagnostics
+* ✅ Part 2: Multi-model Decline Curve Analysis (DCA) (Arps, SEPD, Duong) + segmentation, forecast uncertainty & incremental reserves
 
 ## Tools Used
 
