@@ -12,6 +12,7 @@ This series follows the standard PDA workflow (Data QC → trend analysis → wa
 
 * ✅ Part 1: Data QC & Surveillance Diagnostics
 * ✅ Part 2: Multi-model Decline Curve Analysis (DCA) (Arps, SEPD, Duong) + segmentation, forecast uncertainty & incremental reserves
+* ✅ Part 3: RTA I - Fetkovich type-curve match + Blasingame diagnostics (F-14, F-12 cross-check)
 
 ## Tools Used
 
